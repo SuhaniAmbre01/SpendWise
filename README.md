@@ -92,6 +92,15 @@ Never upload your actual ".env" file or database credentials to GitHub.
 Development Assistance
 GitHub Copilot Chat was used for development assistance and code review.
 
+## AI Development Experience – Code0
+Code0 was used as an AI-assisted development tool during the development of SpendWise.
+1. Project Analysis: Assisted in understanding the project structure and MERN architecture.
+2. Frontend Development: Helped understand React components and frontend functionality.
+3. Backend Development: Assisted in understanding Express APIs and backend operations.
+4. Database Integration: Helped understand MongoDB connectivity and transaction management.
+5. Debugging: Assisted in identifying errors and suggesting possible solutions.
+All suggestions were reviewed, and application functionality was independently tested.
+
 Future Improvements
 - User authentication
 - Monthly spending reports
