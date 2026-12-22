@@ -87,7 +87,7 @@ Never upload your actual ".env" file or database credentials to GitHub.
 
 ### Analytics
 ![Analytics](screenshots/analytics_spendwise1.png)
-![Analytics Details](screenshots/analytics_spendwise2.png)
+![Analytics Details](screenshots/analytics_spendiwise2.png)
 
 Development Assistance
 GitHub Copilot Chat was used for development assistance and code review.
