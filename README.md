@@ -1,33 +1,93 @@
-# SpendWise � MERN Expense Tracker
+SpendWise – Personal Finance Tracker
+SpendWise is a MERN stack-based personal finance management application designed to help users track income, manage expenses, monitor their balance, and understand their spending habits.
 
-SpendWise is a personal finance management application that helps users track income, expenses and overall balance.
+Features
+- Dashboard: View total balance, income, and expenses.
+- Transaction Management: Add, edit, and delete transactions.
+- Expense Tracking: Organize expenses by categories.
+- Analytics: Visualize category-wise expenses using charts.
+- Recent Transactions: View your latest financial activities.
+- Responsive Interface: Clean and user-friendly dashboard.
 
-## Features
-- Dashboard with total balance, income and expenses
-- Add, edit and delete transactions
-- Category-wise expense tracking
-- Expense analytics and charts
-- Recent transaction history
+Technology Stack
 
-## Technology Stack
-- MongoDB
-- Express.js
+Frontend
 - React.js
-- Node.js
 - JavaScript
 - CSS
+- Vite
+- Recharts
+- Axios
+- Lucide React
 
-## Project Structure
-- backend � Server and API
-- frontend � React application
+Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
 
-## Installation
+Project Structure
 
-1. Clone the repository.
-2. Install backend dependencies using npm install.
-3. Install frontend dependencies using npm install.
-4. Configure backend environment variables.
-5. Start the backend and frontend servers.
+SpendWise/
+│
+├── backend/
+│   ├── modules/
+│   ├── routes/
+│   ├── .env.example
+│   ├── package.json
+│   └── server.js
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   ├── package.json
+│   └── vite.config.js
+│
+├── .gitignore
+├── package.json
+└── README.md
 
-## Development Assistance
-GitHub Copilot was used for code review and development assistance.
+Installation and Setup
+
+1. Clone the repository
+git clone https://github.com/SuhaniAmbre01/SpendWise.git
+cd SpendWise
+
+2. Backend Setup
+cd backend
+npm install
+Create a ".env" file using ".env.example" and configure your MongoDB connection string and port.
+Start the backend using the start script configured in "backend/package.json".
+
+3. Frontend Setup
+Open another terminal:
+cd frontend
+npm install
+npm run dev
+
+Open the local URL displayed by Vite in your browser.
+
+Environment Variables
+
+Configure the following variables in "backend/.env":
+
+MONGO_URI=your_mongodb_connection_string
+PORT=5000
+
+Never upload your actual ".env" file or database credentials to GitHub.
+
+Screenshots
+Screenshots of the dashboard, transactions, and analytics will be added here.
+
+Development Assistance
+GitHub Copilot Chat was used for development assistance and code review.
+
+Future Improvements
+- User authentication
+- Monthly spending reports
+- Budget management
+- Export financial reports
+- Improved data visualization
+
+Author
+Developed as a MERN Stack project.
