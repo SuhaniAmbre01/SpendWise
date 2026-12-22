@@ -79,15 +79,15 @@ Never upload your actual ".env" file or database credentials to GitHub.
 ## Screenshots
 
 ### Dashboard
-![Dashboard] (screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard.png)
 
 ### Transactions
-![Transactions] (screenshots/transaction_spendwise.png)
-![Transactions Details] (screenshots/transactions_spendwise2.png)
+![Transactions](screenshots/transaction_spendwise.png)
+![Transactions Details](screenshots/transactions_spendwise2.png)
 
 ### Analytics
-![Analytics] (screenshots/analytics_spendwise1.png)
-![Analytics Details] (screenshots/analytics_spendwise2.png)
+![Analytics](screenshots/analytics_spendwise1.png)
+![Analytics Details](screenshots/analytics_spendwise2.png)
 
 Development Assistance
 GitHub Copilot Chat was used for development assistance and code review.
